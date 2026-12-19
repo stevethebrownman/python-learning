@@ -12,3 +12,5 @@ Learning Python for my Research
 12/18 - Did LeetCode 206 and 21 to help me understand more about how linked lists are stored in Python data, and also used recursion to implement one of the solutions
         Leetcode 167, where I optimized to O(1) space by using two pointers to look for specific elements, rather than using a hashmap that would require O(n) space
 
+12/19 - Started learning the basics of numpy and the utility of it
+
