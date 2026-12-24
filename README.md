@@ -17,3 +17,4 @@ Learning Python for my Research
 12/20 - Learned more numpy basics, such as filtering and broadcasting
         Did LeetCode 11 by using greedy pointers to achieve O(1) space
 
+12/22 & 12/24 - Learned the basics of pandas
